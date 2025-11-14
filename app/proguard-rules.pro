@@ -1,0 +1,2 @@
+-keep class com.envy.koperasi.data.model.** { *; }
+-keep interface com.envy.koperasi.data.api.AuthApiService { *; }

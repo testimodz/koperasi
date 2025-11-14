@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/nav_simpanan"
+        android:icon="@drawable/ic_baseline_book_24"
+        android:title="Simpanan" />
+
+    <item
+        android:id="@+id/nav_pinjaman"
+        android:icon="@drawable/ic_baseline_note_add_24"
+        android:title="Pinjaman" />
+
+    <item
+        android:id="@+id/nav_transaksi"
+        android:icon="@drawable/ic_transaction"
+        android:title="Transaksi" />
+
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/ic_profile"
+        android:title="Profile" />
+
+</menu>
